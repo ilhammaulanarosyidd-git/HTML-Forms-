@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML FORMS</title>
+</head>
+<body>
+
+    <a href="index.html">Back</a>
+
+    <h1><span style="background-color:lightgray ;">HTML FORMS</span></h1>
+    <hr>
+
+    <form>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username"  placeholder="enter your username"required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="enter your email" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="enter your password"required>
+        <br><br>
+
+        <p>Choose your gender:</p>
+
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>  
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <p>Choose your age:</p>
+
+        <select name="age" value="age">
+            <option value="0-25">0-25</option>
+            <option value="26-50">26-50</option>
+            <option value="51+">51+</option>
+        </select>
+
+        <br><br>
+
+        <label for="your message">Your Message:</label><br><br>
+        <textarea name="your message" id="your message" cols="30" rows="10" placeholder="enter your message"></textarea>
+        
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
